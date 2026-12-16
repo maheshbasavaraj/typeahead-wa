@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><title>Typeahead</title>
+<style>
+body{font:14px/1.5 system-ui;width:300px;margin:20px;color:#163831;background:#f6faf8}h1{font-size:21px;margin:0}p{font-size:13px;color:#47655e;margin:5px 0 16px}label{display:block;font-weight:600;margin-top:12px}input{accent-color:#007662}textarea{box-sizing:border-box;width:100%;border:1px solid #b7ccc5;padding:10px;border-radius:9px;font:inherit;resize:vertical;margin:6px 0}button{border:0;border-radius:9px;background:#006952;color:white;padding:9px 20px;font:inherit;cursor:pointer}output{padding-left:12px}</style>
+<h1>Typeahead</h1><p>Tab accepts · Esc dismisses · Enter unchanged</p>
+<label><input type="checkbox" id="enabled"> Suggest as I type</label>
+<label><input type="checkbox" id="ai"> Local AI · Gemma 4 12B</label>
+<p>When no phrase matches, send up to 240 characters of your draft to Ollama on this PC. No chat history.</p>
+<label for="custom">My phrases · one per line</label>
+<textarea id="custom" rows="5" maxlength="20000" placeholder="Please upload your assignment."></textarea>
+<button disabled>Save</button><output role="status"></output><script src="settings.js"></script>

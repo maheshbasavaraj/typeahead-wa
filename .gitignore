@@ -1,0 +1,5 @@
+.pw-profile/
+e2e-out.txt
+e2e-run*.txt
+tests/e2e-last.png
+*.zip
